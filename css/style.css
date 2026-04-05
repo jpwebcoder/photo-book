@@ -1,0 +1,214 @@
+@charset "UTF-8";
+
+/* ------------------------------
+common
+------------------------------ */
+html {
+  font-size: 100%;
+}
+
+body {
+  color: #333;
+  font-size: 0.875rem;
+  background-color: #F4F9FF;
+  line-height: 1.5;
+}
+
+a {
+  color: #333;
+  text-decoration: none;
+  transition: all 0.5s;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+img {
+  max-width: 100%;
+}
+
+li {
+  list-style: none;
+}
+
+.inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ------------------------------
+header
+------------------------------ */
+header {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 60px 0 15px 0;
+}
+
+.header-logo {
+  width: 160px;
+}
+
+/* ------------------------------
+mainvisual
+------------------------------ */
+.mainvisual {
+  max-width: 1000px;
+  margin: 0 auto;
+  margin-bottom: 60px;
+}
+
+/* ------------------------------
+index
+------------------------------ */
+.index {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px 0;
+  margin-bottom: 60px;
+  background-color: #fff;
+}
+
+.section-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.index-list li {
+  list-style: decimal;
+  list-style-position: inside;
+  margin-bottom: 20px;
+}
+
+.index-list li:last-child {
+  margin-bottom: 0;
+}
+
+/* ------------------------------
+detail
+------------------------------ */
+.detail {
+  max-width: 1000px;
+  margin: 0 auto;
+  margin-bottom: 115px;
+}
+
+.detail-inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.detail-flex {
+  display: flex;
+  gap: 60px;
+}
+
+.detail-img {
+  max-width: 45%;
+}
+
+.section-subtitle {
+  font-size: 1.125rem;
+  font-weight: 600;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #dedede;
+  margin-bottom: 16px;
+}
+
+.detail-dl {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #dedede;
+  margin-bottom: 25px;
+}
+
+.detail-dl>div {
+  display: flex;
+}
+
+.detail-dl dt {
+  width: 42px;
+  margin-right: 26px;
+  font-weight: 400;
+}
+
+.detail-text p {
+  margin-bottom: 20px;
+}
+
+.detail-link a {
+  text-decoration: 1px underline #333;
+}
+
+/* ------------------------------
+footer
+------------------------------ */
+footer {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-bottom: 15px;
+}
+
+.footer-inner {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.copyright {
+  font-size: 0.625rem;
+}
+
+/* ------------------------------
+sp
+------------------------------ */
+@media screen and (max-width: 1024px) {
+
+  /* ------------------------------
+  header
+  ------------------------------ */
+  header {
+    padding: 60px 10px 15px 10px;
+  }
+
+  /* ------------------------------
+  mainvisual
+  ------------------------------ */
+  .mainvisual {
+    padding: 0 10px;
+  }
+
+  /* ------------------------------
+  index
+  ------------------------------ */
+  .inner {
+    padding: 0 40px;
+  }
+   .index-list li {
+    list-style-position: outside;
+  }
+  
+  .index-list {
+    padding-left: 1em;
+  }
+
+  /* ------------------------------
+  index
+  ------------------------------ */
+  .detail {
+    padding: 0 40px;
+  }
+
+  .detail-flex {
+    flex-direction: column;
+    gap: 25px;
+  }
+
+  .detail-img {
+    max-width: 100%;
+  }
+
+  footer {
+    padding: 0 40px 15px;
+  }
+}
